@@ -1,0 +1,5 @@
+API1 : https://localhost:7047
+API2 : https://localhost:7073
+API3 : https://localhost:7133
+
+API_Gateway : https://localhost:7200
